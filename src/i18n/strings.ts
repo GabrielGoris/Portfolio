@@ -21,6 +21,7 @@ const pt = {
     close: 'Fechar',
     language: 'Idioma: Português (clique para English)',
     arrangeIcons: 'Organizar ícones',
+    play: 'Reproduzir',
   },
   files: {
     sobre: { icon: 'sobre.txt', title: 'sobre.txt — Bloco de Notas', task: 'sobre.txt' },
@@ -36,6 +37,7 @@ const pt = {
     projetos: { icon: 'projetos', title: 'C:\\projetos — Explorador', task: 'projetos' },
     portfolio: { icon: 'Portfolio.exe', title: 'Portfolio.exe', task: 'Portfolio' },
     reiamarelo: { icon: 'ReiDeAmarelo.exe', title: 'ReiDeAmarelo.exe', task: 'Rei de Amarelo' },
+    cartucho: { icon: 'Cartucho.exe', title: 'Cartucho.exe', task: 'Cartucho' },
   },
   about: {
     label: 'Analista e Desenvolvedor de Sistemas · Pleno',
@@ -81,9 +83,24 @@ const pt = {
     label: 'Projeto próprio · Web + Android',
     desc: 'Lista de desejos para guardar jogos, filmes e o que mais você quer consumir, e depois avaliar com nota. Disponível como site e empacotado como app Android.',
     site: 'abrir o site',
-    code: 'código',
     videoLabel: 'Demonstração do Horizon: tela de visão geral do acervo',
     videoMissing: '[coloque o vídeo em public/demo/horizon.mp4]',
+  },
+  cartucho: {
+    label: 'Projeto próprio · Windows + Linux · Open source',
+    desc: 'Launcher gratuito e open source que encontra, instala, atualiza e abre versões de PC de jogos de console: recomps, ports e emuladores. Cada console tem uma tela inicial inspirada no aparelho de verdade, com tempo de jogo e conquistas.',
+    site: 'abrir o site',
+    code: 'código no GitHub',
+    stageLabel: 'Palco 3D do Cartucho girando entre os consoles',
+    stageCaption: 'palco 3D: gire e escolha o console',
+    stepsTitle: 'Como funciona',
+    steps: [
+      { title: 'Escolha um console', text: 'Gire o palco 3D e entre no console.' },
+      { title: 'Instale com um botão', text: 'Em Descobrir, escolha o jogo. O Cartucho baixa, confere e encontra o executável.' },
+      { title: 'Jogue', text: 'Segure o botão Home do controle para voltar ao Cartucho a qualquer momento.' },
+    ],
+    videoLabel: 'Vídeo de apresentação do Cartucho',
+    videoMissing: '[coloque o vídeo em public/demo/cartucho-demo.mp4]',
   },
   stack: {
     folders: {
@@ -112,6 +129,13 @@ const pt = {
         role: 'Estágio → Júnior → Pleno',
         desc: 'CAD 3D desktop para móveis planejados. Cena 3D, editor de paredes, materiais, orçamento e fórmulas.',
         tags: ['Electron', 'R3F', 'Three.js', 'tRPC', 'Prisma'],
+      },
+      {
+        when: '2026 — hoje',
+        title: 'Cartucho',
+        role: 'Projeto próprio · Open source',
+        desc: 'Launcher de jogos de console no PC, para Windows e Linux, com palco 3D, instalação com um botão, tempo de jogo e conquistas.',
+        tags: ['Electron', 'R3F', 'TanStack Query', 'SQLite'],
       },
       {
         when: '2026 — hoje',
@@ -219,6 +243,7 @@ const pt = {
       horizon: 'Projeto próprio · Web + Android',
       portfolio: 'Projeto próprio · este site',
       reiamarelo: 'Projeto próprio · Jogo',
+      cartucho: 'Projeto próprio · Open source',
     },
     status: (n: number) => `${n} itens`,
   },
@@ -226,7 +251,6 @@ const pt = {
     label: 'Projeto próprio · Este site',
     desc: 'Este portfólio: um desktop retrô com janelas arrastáveis, ícones reposicionáveis, terminal, snake, visualizador de PDF e uma cena 3D, em português e inglês.',
     here: 'você está aqui',
-    code: 'código',
   },
   kingYellow: {
     label: 'Projeto próprio · Jogo',
@@ -235,7 +259,6 @@ const pt = {
     chips: ['Terror', 'Estética PS1'],
     shotLabel: 'Captura do jogo: um cultista de manto amarelo caído no chão, iluminado por uma lanterna',
     shotCaption: 'captura do jogo',
-    code: 'código',
   },
   wallpaper: {
     subtitle: 'Desenvolvedor Full Stack',
@@ -265,6 +288,7 @@ const en: Dict = {
     close: 'Close',
     language: 'Language: English (click for Português)',
     arrangeIcons: 'Arrange icons',
+    play: 'Play',
   },
   files: {
     sobre: { icon: 'about.txt', title: 'about.txt — Notepad', task: 'about.txt' },
@@ -280,6 +304,7 @@ const en: Dict = {
     projetos: { icon: 'projects', title: 'C:\\projects — Explorer', task: 'projects' },
     portfolio: { icon: 'Portfolio.exe', title: 'Portfolio.exe', task: 'Portfolio' },
     reiamarelo: { icon: 'KingInYellow.exe', title: 'KingInYellow.exe', task: 'King in Yellow' },
+    cartucho: { icon: 'Cartucho.exe', title: 'Cartucho.exe', task: 'Cartucho' },
   },
   about: {
     label: 'Systems Analyst & Developer · Mid-level',
@@ -325,9 +350,24 @@ const en: Dict = {
     label: 'Side project · Web + Android',
     desc: 'A wishlist to keep track of games, movies and anything else you want to get to, then rate them. Available on the web and packaged as an Android app.',
     site: 'open the site',
-    code: 'source',
     videoLabel: 'Horizon demo: library overview screen',
     videoMissing: '[put the video at public/demo/horizon.mp4]',
+  },
+  cartucho: {
+    label: 'Side project · Windows + Linux · Open source',
+    desc: 'A free, open-source launcher that finds, installs, updates and launches PC versions of console games: recomps, ports and emulators. Every console gets a home screen inspired by the real hardware, with playtime and achievements.',
+    site: 'open the site',
+    code: 'source on GitHub',
+    stageLabel: 'Cartucho 3D stage spinning between consoles',
+    stageCaption: '3D stage: spin it and pick a console',
+    stepsTitle: 'How it works',
+    steps: [
+      { title: 'Pick a console', text: 'Spin the 3D stage and step into a console.' },
+      { title: 'Install with one button', text: 'Find a game in Discover. Cartucho downloads it, checks it and finds the executable.' },
+      { title: 'Play', text: 'Hold your controller’s Home button to jump back to Cartucho at any time.' },
+    ],
+    videoLabel: 'Cartucho presentation video',
+    videoMissing: '[put the video at public/demo/cartucho-demo.mp4]',
   },
   stack: {
     folders: {
@@ -356,6 +396,13 @@ const en: Dict = {
         role: 'Intern → Junior → Mid-level',
         desc: 'Desktop 3D CAD for custom furniture. 3D scene, wall editor, materials, budgeting and formulas.',
         tags: ['Electron', 'R3F', 'Three.js', 'tRPC', 'Prisma'],
+      },
+      {
+        when: '2026 — now',
+        title: 'Cartucho',
+        role: 'Side project · Open source',
+        desc: 'Launcher for console games on PC, for Windows and Linux, with a 3D stage, one-button installs, playtime and achievements.',
+        tags: ['Electron', 'R3F', 'TanStack Query', 'SQLite'],
       },
       {
         when: '2026 — now',
@@ -463,6 +510,7 @@ const en: Dict = {
       horizon: 'Side project · Web + Android',
       portfolio: 'Side project · this site',
       reiamarelo: 'Side project · Game',
+      cartucho: 'Side project · Open source',
     },
     status: (n: number) => `${n} items`,
   },
@@ -470,7 +518,6 @@ const en: Dict = {
     label: 'Side project · This site',
     desc: 'This portfolio: a retro desktop with draggable windows, movable icons, a terminal, snake, a PDF viewer and a 3D scene, in Portuguese and English.',
     here: 'you are here',
-    code: 'source',
   },
   kingYellow: {
     label: 'Side project · Game',
@@ -479,7 +526,6 @@ const en: Dict = {
     chips: ['Horror', 'PS1 aesthetic'],
     shotLabel: 'Game screenshot: a cultist in a yellow robe lying on the floor, lit by a lantern',
     shotCaption: 'game screenshot',
-    code: 'source',
   },
   wallpaper: {
     subtitle: 'Full Stack Developer',

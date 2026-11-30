@@ -14,13 +14,7 @@ export function KingYellow() {
           {c}
         </span>
       ))}
-      <div className="mt-3 mb-4">
-        <a className="btn" href={profile.kingInYellow.repo} target="_blank" rel="noreferrer">
-          {k.code}
-        </a>
-      </div>
-
-      <figure className="m-0 bevel-in bg-lo">
+      <figure className="mt-3 mx-0 mb-0 bevel-in bg-lo">
         <img
           src={profile.kingInYellow.screenshot}
           alt={k.shotLabel}

@@ -1,6 +1,7 @@
 import { useRef, type ReactNode } from 'react'
 import { WINDOW_IDS, type WinId, type WindowManager } from '../hooks/useWindowManager'
 import { About } from '../windows/About'
+import { Cartucho } from '../windows/Cartucho'
 import { Contact } from '../windows/Contact'
 import { Experience } from '../windows/Experience'
 import { Horizon } from '../windows/Horizon'
@@ -36,6 +37,7 @@ const WINDOWS: Record<WinId, { width: number; body?: string; render: (c: Ctx) =>
   projetos: { width: 560, render: ({ wm }) => <Projects open={wm.open} /> },
   portfolio: { width: 560, render: () => <PortfolioApp /> },
   reiamarelo: { width: 640, render: () => <KingYellow /> },
+  cartucho: { width: 760, render: () => <Cartucho /> },
 }
 
 export function Desktop({ wm, onShutdown }: Ctx) {

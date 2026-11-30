@@ -1,9 +1,11 @@
 import type { WinId } from '../hooks/useWindowManager'
+import cartuchoIcon from '../assets/icons/cartucho.png'
 import horizonIcon from '../assets/icons/horizon.png'
 import newcadIcon from '../assets/icons/newcad.png'
 
 const appIcons: Partial<Record<WinId, string>> = {
   horizon: horizonIcon,
+  cartucho: cartuchoIcon,
   newcad: newcadIcon,
 }
 
@@ -22,6 +24,7 @@ const paths: Record<WinId, string> = {
   projetos: 'M4 10h10l3 4h15v16H4ZM14 19l-3 3 3 3M22 19l3 3-3 3M19.5 18l-3 8',
   portfolio: 'M3 6h30v20H3ZM13 32h10M18 26v6M3 11h30M7 15h9v7H7ZM20 15h9M20 19h6',
   reiamarelo: 'M14 4h8M18 4v3M11 7h14l-2 4H13ZM13 11v14M23 11v14M11 25h14v5H11ZM18 15v5',
+  cartucho: 'M8 4h20v20l-3 3v5H11v-5l-3-3ZM12 8h12v10H12ZM14 28v4M18 28v4M22 28v4',
 }
 
 const tints: Partial<Record<WinId, string>> = {

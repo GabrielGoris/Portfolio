@@ -1,6 +1,6 @@
-import { useState } from 'react'
-import { useLang } from '../i18n/LangContext'
+import { DemoVideo } from '../components/DemoVideo'
 import { profile } from '../data/profile'
+import { useLang } from '../i18n/LangContext'
 
 const STACK = ['React', 'TypeScript', 'Vite', 'Tailwind', 'Capacitor', 'Vercel']
 
@@ -20,60 +20,14 @@ export function Horizon() {
         <a className="btn" href={profile.horizon.site} target="_blank" rel="noreferrer">
           {t.horizon.site}
         </a>
-        <a className="btn" href={profile.horizon.repo} target="_blank" rel="noreferrer">
-          {t.horizon.code}
-        </a>
       </div>
-      <DemoVideo />
+      <DemoVideo
+        src={profile.horizon.video}
+        poster={profile.horizon.poster}
+        label={t.horizon.videoLabel}
+        missing={t.horizon.videoMissing}
+        muted
+      />
     </>
-  )
-}
-
-function DemoVideo() {
-  const { t } = useLang()
-  const [started, setStarted] = useState(false)
-  const [failed, setFailed] = useState(false)
-  const { video, poster } = profile.horizon
-
-  return (
-    <div className="bevel-in bg-desk">
-      <div className="relative aspect-video">
-        {started && !failed ? (
-          <video
-            src={video}
-            poster={poster}
-            aria-label={t.horizon.videoLabel}
-            autoPlay
-            controls
-            loop
-            muted
-            playsInline
-            preload="none"
-            onError={() => setFailed(true)}
-            className="absolute inset-0 size-full object-contain bg-lo"
-          />
-        ) : (
-          <button
-            type="button"
-            onClick={() => setStarted(true)}
-            disabled={failed}
-            aria-label={t.horizon.videoLabel}
-            className="group absolute inset-0 size-full p-0 border-0 bg-lo cursor-pointer disabled:cursor-default"
-          >
-            <img src={poster} alt="" className="size-full object-contain opacity-70 group-hover:opacity-90 group-disabled:opacity-40" />
-            {!failed && (
-              <span className="absolute inset-0 flex items-center justify-center">
-                <span className="flex items-center gap-3 bg-face bevel px-4 py-2 text-txt group-hover:bg-tl group-active:bevel-in">
-                  <span aria-hidden="true" className="text-acc group-hover:text-txt">
-                    ▶
-                  </span>
-                </span>
-              </span>
-            )}
-          </button>
-        )}
-      </div>
-      {failed && <div className="px-2 py-1 text-xs text-star border-t-2 border-hi">{t.horizon.videoMissing}</div>}
-    </div>
   )
 }

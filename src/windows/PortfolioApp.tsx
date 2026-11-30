@@ -1,4 +1,3 @@
-import { profile } from '../data/profile'
 import { useLang } from '../i18n/LangContext'
 
 const STACK = ['React', 'TypeScript', 'Vite', 'Tailwind', 'React Three Fiber', 'pdf.js']
@@ -20,11 +19,6 @@ export function PortfolioApp() {
           {s}
         </span>
       ))}
-      <div className="mt-3">
-        <a className="btn" href={profile.portfolio.repo} target="_blank" rel="noreferrer">
-          {t.portfolioApp.code}
-        </a>
-      </div>
     </>
   )
 }

@@ -4,7 +4,7 @@ import { FileIcon } from '../components/Icons'
 const FOLDERS = {
   front: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
   mobile: ['Capacitor', 'Android'],
-  api: ['tRPC', 'Prisma', 'Vercel', 'GitHub Actions'],
+  api: ['tRPC', 'TanStack Query', 'Zod', 'Prisma', 'Vercel', 'GitHub Actions'],
   three: ['React Three Fiber', 'Three.js', 'Drei'],
   desktop: ['Electron', 'SQLite', 'Vitest'],
 } as const

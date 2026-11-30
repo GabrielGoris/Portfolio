@@ -14,10 +14,11 @@ export const WINDOW_IDS = [
   'projetos',
   'portfolio',
   'reiamarelo',
+  'cartucho',
 ] as const
 export type WinId = (typeof WINDOW_IDS)[number]
 
-export const PROJECT_IDS = ['newcad', 'horizon', 'portfolio', 'reiamarelo'] as const satisfies readonly WinId[]
+export const PROJECT_IDS = ['newcad', 'cartucho', 'horizon', 'portfolio', 'reiamarelo'] as const satisfies readonly WinId[]
 
 export const DESKTOP_IDS: readonly WinId[] = [
   'sobre',
