@@ -259,6 +259,7 @@ const pt = {
     chips: ['Terror', 'Estética PS1'],
     shotLabel: 'Captura do jogo: um cultista de manto amarelo caído no chão, iluminado por uma lanterna',
     shotCaption: 'captura do jogo',
+    site: 'abrir o site',
   },
   wallpaper: {
     subtitle: 'Desenvolvedor Full Stack',
@@ -526,6 +527,7 @@ const en: Dict = {
     chips: ['Horror', 'PS1 aesthetic'],
     shotLabel: 'Game screenshot: a cultist in a yellow robe lying on the floor, lit by a lantern',
     shotCaption: 'game screenshot',
+    site: 'open the site',
   },
   wallpaper: {
     subtitle: 'Full Stack Developer',

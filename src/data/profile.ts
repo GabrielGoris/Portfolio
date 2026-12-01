@@ -18,6 +18,7 @@ export const profile = {
     poster: '/demo/cartucho-demo.jpg',
   },
   kingInYellow: {
+    site: 'https://yellowking.horizonclub.com.br',
     screenshot: '/demo/rei-de-amarelo.jpg',
   },
 } as const
